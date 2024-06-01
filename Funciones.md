@@ -45,3 +45,27 @@ Suma o resta los dias que quieras a un objeto Date y lo mantiene como Date o con
 `public synchronized String DateSumaDay(String pattern, Date fechaHora, Integer day)`
 <br>o
 <br>`public synchronized Date DateSumaDay(Date fechaHora, Integer day)`
+
+#FunValInt
+A continuación se presentan las funciones de la clase `FunValInt`:
+
+## IntegerValidador
+Valida que el objeto Integer no venga null y en caso contrario lo iguala a 0.
+
+`public int IntegerValidador(Integer numero)`
+
+#FunValDate
+A continuación se presentan las funciones de la clase `FunValDate`:
+
+## DateValidador
+Valida que el objeto Integer no venga null y en caso contrario lo iguala a 0.
+
+`public Date DateValidador(Date fechaHora)`
+
+#FunValStr
+A continuación se presentan las funciones de la clase `FunValStr`:
+
+## StringValidador
+Valida que el objeto Integer no venga null y en caso contrario lo iguala a 0.
+
+`public String StringValidador(String texto)`
