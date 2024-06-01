@@ -2,17 +2,27 @@
 A continuación se presentan las funciones de la clase `FunDate`:
 
 ## StringToDate
-Convierte un String en un objeto Date.
+Convierte una fecha String en un objeto Date.
+Se le debe entregar el formato de la fecha segun el string
 
 `public static Date StringToDate(String pattern, String fechaHora)`
 
+Ejemplo:
+<br>`String fechaHora = "10/07/1994"`
+<br>`String pattern = dd/MM/yyyy`
+<br>o
+<br>`String fechaHora = "07/10/1994"`
+<br>`String pattern = MM/dd/yyyy`
+
 ## DateToString
 Convierte un objeto Date en un String.
+<br>Se le debe entregar el formato de salida en pattern.
 
 `public static String DateToString(String pattern, Date fechaHora)`
 
 ## DateSuma
 Suma o resta una cantidad de tiempo a un objeto Date y lo mantiene como Date o convierte a String según sea necesario.
+<br>Se le debe entregar el formato de salida en pattern si lo quiere como String.
 
 `public synchronized Date DateSuma(Date fechaHora, Integer day, Integer month, Integer year, Integer hour, Integer minute, Integer second)`
 <br>o
@@ -20,6 +30,7 @@ Suma o resta una cantidad de tiempo a un objeto Date y lo mantiene como Date o c
 
 ## DateSumaMonth
 Suma o resta los meses que quieras a un objeto Date y lo mantiene como Date o convierte a String según sea necesario.
+<br>Se le debe entregar el formato de salida en pattern si lo quiere como String.
 
 `public synchronized Date DateSumaMonth(Date fechaHora, Integer month)`
 <br>o
@@ -27,6 +38,7 @@ Suma o resta los meses que quieras a un objeto Date y lo mantiene como Date o co
 
 ## DateSumaYear
 Suma o resta los años que quieras a un objeto Date y lo mantiene como Date o convierte a String según sea necesario.
+<br>Se le debe entregar el formato de salida en pattern si lo quiere como String.
 
 `public synchronized String DateSumaYear(String pattern, Date fechaHora, Integer year)`
 <br>o
@@ -34,6 +46,7 @@ Suma o resta los años que quieras a un objeto Date y lo mantiene como Date o co
 
 ## DateSumaHour
 Suma o resta las horas que quieras a un objeto Date y lo mantiene como Date o convierte a String según sea necesario.
+<br>Se le debe entregar el formato de salida en pattern si lo quiere como String.
 
 `public synchronized Date DateSumaHour(Date fechaHora, Integer horas)`
 <br>o
@@ -41,6 +54,7 @@ Suma o resta las horas que quieras a un objeto Date y lo mantiene como Date o co
 
 ## DateSumaDay
 Suma o resta los dias que quieras a un objeto Date y lo mantiene como Date o convierte a String según sea necesario.
+<br>Se le debe entregar el formato de salida en pattern si lo quiere como String.
 
 `public synchronized String DateSumaDay(String pattern, Date fechaHora, Integer day)`
 <br>o
