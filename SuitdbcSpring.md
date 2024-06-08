@@ -95,9 +95,8 @@ A continuacion se presenta la clase `FunJdbcSpringSaveImpl` la cual contiene la 
 
         private JdbcTemplate jdbcTemplate;
 
-        public setJdbcTemplate(@Qualifier("data-base-connection") DataSource dataSource){
-            this.jdbcTemplate = new JdbcTemplate(dataSource);
-            FunJdbcSpringSaveImpl(jdbcTemplate);
+        public MyRepositoryImpl (@Qualifier("data-base-connection") DataSource dataSource){
+            super(new JdbcTemplate(dataSource));
         }
 
         @Override
