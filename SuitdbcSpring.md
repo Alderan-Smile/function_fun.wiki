@@ -75,11 +75,11 @@ Y
 # FunJdbcSpringSave
 A continuacion se presenta la interface `FunJdbcSpringSave` la cual contiene la declacacion de las funciones:
 
-    <T, R> void save(T obj, R obj2)
+    <T, R> void save(T obj)
 
 y
 
-    <T, R> void saveAll(List<T> list)
+    <T> void saveAll(List<T> list)
 
 Para usar se debe hacer bajo el siguiente ejemplo:
 
