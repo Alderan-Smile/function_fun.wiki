@@ -20,16 +20,16 @@ Luego se debe importar la clase `FunctionFun` y se podrá usar las funciones que
 # Funciones por carpetas
 
 ## function_fun.DateAndTime
-Esta carpeta tiene funciones correspondientes a la manipulacion de Date y su conversion a String.
+Esta carpeta tiene funciones correspondientes a la manipulación de Date y su conversion a String.
 
 ## function_fun.OtherFun
-Aqui se encontraran funcionalidades que no tengan categoria propia correspondiente o que solo tendran 1 tipo de funcionalidad
+Aquí se encontraran funcionalidades que no tengan categoría propia correspondiente o que solo tendrán 1 tipo de funcionalidad
 
 ## function_fun.SuitJdbcSpring
-Aqui se encontraran funcionalidades y anotaciones perfectas para usar Spring JDBC con save() y saveAll(), emulando las funcionalidades de JPA.
+Aquí se encontraran funcionalidades y anotaciones perfectas para usar Spring JDBC con save() y saveAll(), emulando las funcionalidades de JPA.
 
 ## function_fun.ValidadorMaxMinEqual
-Aqui se encontraran validadores de valores maximos, minimos o iguales segun sea conveniente.
+Aquí se encontraran validadores de valores máximos, mínimos o iguales según sea conveniente.
 
 ## function_fun.VoidNullValidador
-Aqui podras encontrar validadores especiales para distintos tipos de datos/variables.
+Aquí podrás encontrar validadores especiales para distintos tipos de datos/variables.

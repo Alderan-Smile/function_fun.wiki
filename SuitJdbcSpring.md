@@ -23,7 +23,8 @@ Y
 
 # AnnotationsJdbcSpring.PrimaryKey
 A continuación, se presentan las funcionalidad de la clase `PrimaryKey`:
-Esta clase funciona como una anotación sobre las variables para darle el nombre de las columnas de una tabla, esta funcionalidad complementaria obligatoria es para poder usar correctamente las funciones de la SuitJdbcSpring.
+Esta clase funciona como una anotación sobre la declaración de clase para PrimaryKey para darle el nombre de las columnas de una tabla, esta funcionalidad complementaria obligatoria es para poder usar correctamente las funciones de la SuitJdbcSpring.
+Observación: el uso de una clase que actué como primary key es obligatorio ya que la sentencia update la usa para poder identificar/filtrar los datos y poder actualizar.
 Ejemplo:
 
     @Data
